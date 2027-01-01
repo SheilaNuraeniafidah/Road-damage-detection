@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../valid/images
+
+nc: 4
+names: ['alligator cracking', 'lateral cracking', 'longitudinal cracking', 'pothole']
+
+roboflow:
+  workspace: kantor-uskvs
+  project: road-damage-indonesia
+  version: 5
+  license: MIT
+  url: https://universe.roboflow.com/kantor-uskvs/road-damage-indonesia/dataset/5
